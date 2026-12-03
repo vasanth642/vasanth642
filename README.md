@@ -14,10 +14,7 @@ designed for transferring multi-gigabyte files directly between peers.
 </p>
 
 <p>
-<strong>Tech:</strong> React · Node.js · WebRTC · Socket.IO · Tailwind CSS
-</p>
-
-<p>
+<strong>Tech:</strong> React · Node.js · WebRTC · Socket.IO · Tailwind CSS<br>
 <a href="https://github.com/vasanth642/RoninP2P">View Repository →</a>
 </p>
 
@@ -36,14 +33,27 @@ asynchronous PostgreSQL persistence.
 </p>
 
 <p>
-<strong>Tech:</strong> Valkey · Lua · PostgreSQL · React · Tailwind CSS · Zerops 
-</p>
-
-<p>
+<strong>Tech:</strong> Valkey · Lua · PostgreSQL · React · Tailwind CSS · Zerops<br>
 <a href="https://github.com/vasanth642/Valkyrie-Alloc">View Repository →</a>
 </p>
 
 <br clear="right">
+
+<img align="left" src="./assets/CampusAssist.png" width="165" alt="Campify">
+
+<h3>Campify</h3>
+
+<p>
+Discuss campus life, resolve college and hostel issues, share study resources, get guidance, 
+  ask for help, and connect with students across Indian institutions.
+</p>
+
+<p>
+<strong>Tech:</strong> React · Next.js · TypeScript · Drizzle ORM · Tailwind CSS<br>
+<a href="https://github.com/vasanth642/Campify">View Repository →</a>
+</p>
+
+<br clear="left">
 
 <h1 align="center">Tech Stack</h1>
 
